@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0f1420;color:#eef2ff}
+header{display:flex;gap:12px;align-items:center;padding:16px 20px;background:#16203a}header h1{margin:0;font-size:24px}header p{flex:1;opacity:.85}
+main{max-width:860px;margin:auto;padding:16px;display:grid;gap:16px}.card{background:#1a2745;border-radius:14px;padding:16px}
+button{background:#ffb020;border:0;border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer}
+input,textarea{width:100%;margin:6px 0;padding:10px;border-radius:10px;border:1px solid #33477a;background:#0f1830;color:#fff}
+.article{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #2a3a63}
+.note{opacity:.75;font-size:13px}.price{color:#ffb020;font-weight:800}

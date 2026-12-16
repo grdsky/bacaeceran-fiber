@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BacaEceran — Pay-per-article on Fiber</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><h1>📖 BacaEceran</h1><p id="tag">Bayar per artikel, bukan langganan. / Pay per article, not subscriptions.</p>
+<button id="lang">EN</button></header>
+<main>
+<section class="card"><h2 id="h-wallet">Dompet Fiber (demo)</h2>
+<p><span id="bal-label">Saldo channel</span>: <b id="bal">50.00 CKB</b> · <span id="chan">Channel: demo-open · testnet</span></p>
+<p class="note" id="note">Mode demo lokal: pembayaran disimulasikan di browser. Integrasi asli memakai @nervosnetwork/fiber-js (node WASM di browser, invoice Fiber) — lihat README. / Local demo mode: payments simulated in-browser. Real integration uses @nervosnetwork/fiber-js — see README.</p></section>
+<section class="card"><h2 id="h-articles">Artikel kreator</h2><div id="list"></div></section>
+<section class="card" id="reader" hidden><h2 id="r-title"></h2><div id="r-body"></div>
+<p class="note" id="r-receipt"></p></section>
+<section class="card"><h2 id="h-creator">Dashboard kreator</h2>
+<p><span id="earn-label">Pendapatan</span>: <b id="earn">0.00 CKB</b> · <span id="sales-label">Terjual</span>: <b id="sales">0</b></p>
+<form id="publish"><input id="p-title" placeholder="Judul artikel / Article title" required>
+<input id="p-price" type="number" step="0.01" min="0.01" value="0.50" required>
+<textarea id="p-body" placeholder="Isi artikel… / Article body…" required></textarea>
+<button id="p-btn">Terbitkan / Publish</button></form></section>
+</main><script src="fiber-adapter.js"></script><script src="app.js"></script></body></html>
